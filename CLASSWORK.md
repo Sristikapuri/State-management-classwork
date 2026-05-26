@@ -19,7 +19,7 @@ In-store ordering app for **Himalayan Brew**: five hardcoded coffees, per-item +
 
 ## Task (b) — Provider implementation
 
-See `lib/providers/menu_providers.dart` and `lib/state/cart_state.dart`.
+See `lib/screens/menu_screen.dart` (providers at top) and `lib/state/cart_state.dart`.
 
 - `menuProvider` — static list  
 - `cartProvider` — `CartNotifier` with immutable `CartState` (`addItem`, `removeItem`, `clear`)  
